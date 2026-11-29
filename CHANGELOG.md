@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/giocaizzi/py3dinterpolations/compare/v1.0.1...v1.0.2) (2026-11-29)
+
+
+### Fixed
+
+* **ci:** restrict workflow token permissions ([#117](https://github.com/giocaizzi/py3dinterpolations/issues/117)) ([b29b1ec](https://github.com/giocaizzi/py3dinterpolations/commit/b29b1ec4c40c0c423f8a1de6dbeed0b6042c55a0))
+
 ## [1.0.1](https://github.com/giocaizzi/py3dinterpolations/compare/v1.0.0...v1.0.1) (2026-10-17)
 
 
